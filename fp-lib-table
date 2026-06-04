@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "#hypr_fp") (type "KiCad") (uri "${KIPRJMOD}/lib/hypr/hypr-footprints.pretty") (options "") (descr ""))
+)

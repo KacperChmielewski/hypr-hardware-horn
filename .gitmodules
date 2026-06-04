@@ -1,0 +1,3 @@
+[submodule "lib/hypr"]
+	path = lib/hypr
+	url = git@github.com:hypr/hypr-hardware-kicad-library.git

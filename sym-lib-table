@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "#hypr_sym") (type "KiCad") (uri "${KIPRJMOD}/lib/hypr/hypr-symbols/hypr.kicad_sym") (options "") (descr ""))
+	(lib (name "#hypr_dblib") (type "Database") (uri "${KIPRJMOD}/lib/hypr/hypr_dblib.kicad_dbl") (options "") (descr ""))
+)

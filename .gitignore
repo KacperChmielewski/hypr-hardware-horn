@@ -1,0 +1,12 @@
+bom/*
+*.csv
+fp-info-cache
+gerber*
+production/*
+*.step
+*.xml
+*.zip
+*.lck
+.history
+.history_trim
+!hypr-gerber/
